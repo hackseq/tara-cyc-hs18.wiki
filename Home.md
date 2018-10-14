@@ -1,5 +1,3 @@
-Welcome to the tara-cyc-hs18 wiki!
-
 # Project Background
 
 ## Prior Sample/Data Processing
